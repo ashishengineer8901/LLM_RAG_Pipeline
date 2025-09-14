@@ -1,0 +1,35 @@
+{
+  "plan": {
+    "methods": [
+      "header_based",
+      "sentence_token"
+    ],
+    "child_max_tokens": 350,
+    "overlap_tokens": 60,
+    "rules": [
+      "keep_figure_caption_together"
+    ],
+    "notes": "Structured prose"
+  },
+  "chunks": [
+    {
+      "text": "# Intro\n\nThis is a sample document. It has headings and sentences.",
+      "start_char": 0,
+      "end_char": 66,
+      "est_tokens": 15,
+      "method": "header_based"
+    },
+    {
+      "text": "## Details\n\nMore text...",
+      "start_char": 66,
+      "end_char": 90,
+      "est_tokens": 6,
+      "method": "header_based"
+    }
+  ],
+  "parent_count": 1,
+  "mapping": [
+    0,
+    0
+  ]
+}
